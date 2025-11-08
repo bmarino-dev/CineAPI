@@ -1,0 +1,7 @@
+#ignorar archivos sensibles y de uso local
+db.sqlite3
+peliculas/__pycache__/
+peliculas/migrations/__pycache__/
+cineapi/__pycache__/
+cineapi/.env
+venv
